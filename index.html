@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Seasonings & Pantry Essentials | Madamcp Condi-Store Enterprise</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="icon" href="assets/images/logo/madamcp-mark.webp" type="image/webp">
+  <script src="assets/js/navigation.js" defer></script>
+  <script src="assets/js/cart.js" defer></script>
+  <script src="assets/js/home.js" defer></script>
+</head>
+<body class="home-page">
+
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="top-bar">Seasonings, sauces and everyday Nigerian pantry staples</div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Madamcp Condi-Store Enterprise home">
+        <img class="brand-mark" src="assets/images/logo/madamcp-mark.webp" width="48" height="48" alt="">
+        <span class="brand-wordmark"><strong>Madamcp</strong><small>Condi-Store Enterprise</small></span>
+      </a>
+      <button type="button" class="menu-toggle button" aria-controls="site-nav" aria-expanded="false" hidden>Menu</button>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="shop.html">Shop All</a>
+        <a href="#categories">Categories</a>
+        <a href="#meal-ideas">Meal ideas</a>
+        <a class="header-cart" href="cart.html" aria-label="Cart"><svg aria-hidden="true" viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h2l2.5 12h12l2-9H5"/><circle cx="9" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg><span class="cart-badge" aria-hidden="true" hidden></span></a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+
+  <main id="main">
+    <section class="hero" aria-label="Pantry highlights">
+      <div class="hero-gallery" id="hero-gallery">
+        <article class="hero-scene scene-spice" data-scene>
+          <picture class="hero-art" aria-hidden="true">
+            <source media="(max-width: 48rem)" srcset="assets/images/banners/spice-burst-mobile.webp">
+            <source media="(min-width: 100rem) and (min-resolution: 1.5dppx), (min-width: 144rem)" srcset="assets/images/banners/spice-burst-8k.webp">
+            <img src="assets/images/banners/spice-burst.webp" alt="" width="2094" height="3840" fetchpriority="high">
+          </picture>
+          <div class="container scene-inner">
+            <div class="scene-copy">
+              <h1>Big flavour.<br><em>Every day.</em></h1>
+              <p>From the first pinch of seasoning to the last spoon of stew, find the pantry essentials you reach for most.</p>
+              <a href="shop.html" class="button button-primary">Shop the pantry <span aria-hidden="true">↗︎</span></a>
+            </div>
+            <a class="scene-glass glass" href="shop.html?category=seasonings">
+              <span>Packaged seasonings</span><strong>Find your flavour <span aria-hidden="true">↗︎</span></strong>
+            </a>
+          </div>
+        </article>
+        <article class="hero-scene scene-sauce" data-scene hidden>
+          <div class="hero-art" aria-hidden="true"><img src="assets/images/banners/chilli-garlic.webp" alt="" loading="lazy" decoding="async"></div>
+          <div class="container scene-inner">
+            <div class="scene-copy">
+              <h2>Turn up<br><em>the heat.</em></h2>
+              <p>Explore tomato products, pepper sauces and condiments for stews, marinades and the meals you make your own.</p>
+              <a href="shop.html?category=sauces" class="button button-primary">Explore sauces <span aria-hidden="true">↗︎</span></a>
+            </div>
+            <a class="scene-glass glass" href="shop.html?category=tomatoes">
+              <span>Tomato products</span><strong>Start with a good base <span aria-hidden="true">↗︎</span></strong>
+            </a>
+          </div>
+        </article>
+        <article class="hero-scene scene-pasta" data-scene hidden>
+          <div class="hero-art" aria-hidden="true"><img src="assets/images/banners/pasta-pantry.webp" alt="" loading="lazy" decoding="async"></div>
+          <div class="container scene-inner">
+            <div class="scene-copy">
+              <h2>Make tonight<br><em>pasta night.</em></h2>
+              <p>Pick a pasta, build a tomato base and finish with the seasoning you love.</p>
+              <a href="shop.html?category=pasta" class="button button-primary">Explore pasta <span aria-hidden="true">↗︎</span></a>
+            </div>
+            <a class="scene-glass glass" href="#meal-ideas">
+              <span>Cooking inspiration</span><strong>Plan your next meal <span aria-hidden="true">↗︎</span></strong>
+            </a>
+          </div>
+        </article>
+      </div>
+      <div class="scene-controls container" role="group" aria-label="Pantry highlights" hidden>
+        <button type="button" aria-pressed="true" aria-controls="hero-gallery">Seasonings</button>
+        <button type="button" aria-pressed="false" aria-controls="hero-gallery">Sauces</button>
+        <button type="button" aria-pressed="false" aria-controls="hero-gallery">Pasta night</button>
+      </div>
+      <p class="visually-hidden" id="scene-status" role="status"></p>
+    </section>
+
+    <div class="ticker-zone" aria-label="Shop highlights">
+      <div class="ticker-ribbon" id="shop-ticker">
+        <div class="ticker-track">
+          <div class="ticker-group"><span>Big flavour</span><b>✦</b><span>Nigerian pantry favourites</span><b>✦</b><span>Seasonings and sauces</span><b>✦</b><span>Relief Market, Owerri</span><b>✦</b><span>Everyday cooking</span><b>✦</b></div>
+          <div class="ticker-group" aria-hidden="true"><span>Big flavour</span><b>✦</b><span>Nigerian pantry favourites</span><b>✦</b><span>Seasonings and sauces</span><b>✦</b><span>Relief Market, Owerri</span><b>✦</b><span>Everyday cooking</span><b>✦</b></div>
+          <div class="ticker-group" aria-hidden="true"><span>Big flavour</span><b>✦</b><span>Nigerian pantry favourites</span><b>✦</b><span>Seasonings and sauces</span><b>✦</b><span>Relief Market, Owerri</span><b>✦</b><span>Everyday cooking</span><b>✦</b></div>
+          <div class="ticker-group" aria-hidden="true"><span>Big flavour</span><b>✦</b><span>Nigerian pantry favourites</span><b>✦</b><span>Seasonings and sauces</span><b>✦</b><span>Relief Market, Owerri</span><b>✦</b><span>Everyday cooking</span><b>✦</b></div>
+        </div>
+      </div>
+    </div>
+
+    <section class="section container picks" aria-labelledby="picks-title">
+      <div class="section-heading">
+        <h2 id="picks-title">Pantry picks</h2>
+        <a href="shop.html">Shop all products <span aria-hidden="true">↗︎</span></a>
+      </div>
+      <ul class="pick-grid">
+          <li><a class="pick-card pick-spicity" href="product.html?id=spicity">
+            <img src="assets/images/categories/seasonings.webp" alt="" loading="lazy" decoding="async">
+            <span class="pick-copy"><small>Packaged seasoning</small><strong>Spicity</strong><span>For rice dishes and stews</span></span>
+            <span class="pick-arrow" aria-hidden="true">↗︎</span>
+          </a></li>
+          <li><a class="pick-card pick-knorr" href="product.html?id=knorr">
+            <img src="assets/images/categories/seasoning-cubes.webp" alt="" loading="lazy" decoding="async">
+            <span class="pick-copy"><small>Seasoning cubes</small><strong>Knorr</strong><span>For stocks and soups</span></span>
+            <span class="pick-arrow" aria-hidden="true">↗︎</span>
+          </a></li>
+          <li><a class="pick-card pick-sachet-tomato-paste" href="product.html?id=sachet-tomato-paste">
+            <img src="assets/images/categories/tomato-shelf.webp" alt="" loading="lazy" decoding="async">
+            <span class="pick-copy"><small>Tomato products</small><strong>Sachet Tomato Paste</strong><span>For starting a tomato base</span></span>
+            <span class="pick-arrow" aria-hidden="true">↗︎</span>
+          </a></li>
+          <li><a class="pick-card pick-spaghetti" href="product.html?id=spaghetti">
+            <img src="assets/images/categories/spaghetti-packs.webp" alt="" loading="lazy" decoding="async">
+            <span class="pick-copy"><small>Pasta</small><strong>Spaghetti</strong><span>For quick weeknight meals</span></span>
+            <span class="pick-arrow" aria-hidden="true">↗︎</span>
+          </a></li>
+      </ul>
+    </section>
+
+    <section id="categories" class="category-section" aria-labelledby="category-title">
+      <div class="container section">
+        <div class="section-heading"><h2 id="category-title">Shop by category</h2></div>
+        <ul class="category-grid">
+          <li><a class="category-card category-seasonings" href="shop.html?category=seasonings">
+            <img src="assets/images/categories/seasonings.webp" alt="" loading="lazy" decoding="async">
+            <span class="category-copy"><strong>Packaged Seasonings</strong><span>Spicity, Mivina, De Hero and Benni</span></span>
+            <span class="category-arrow" aria-hidden="true">↗︎</span>
+          </a></li>
+          <li><a class="category-card category-spices" href="shop.html?category=spices">
+            <img src="assets/images/categories/spices.webp" alt="" loading="lazy" decoding="async">
+            <span class="category-copy"><strong>Cooking Spices</strong><span>Curry, thyme and all-purpose blends</span></span>
+            <span class="category-arrow" aria-hidden="true">↗︎</span>
+          </a></li>
+          <li><a class="category-card category-seasoning-cubes" href="shop.html?category=seasoning-cubes">
+            <img src="assets/images/categories/seasoning-cubes.webp" alt="" loading="lazy" decoding="async">
+            <span class="category-copy"><strong>Seasoning Cubes</strong><span>Maggi Star and Knorr</span></span>
+            <span class="category-arrow" aria-hidden="true">↗︎</span>
+          </a></li>
+          <li><a class="category-card category-nigerian-spices" href="shop.html?category=nigerian-spices">
+            <img src="assets/images/categories/nigerian-spices.webp" alt="" loading="lazy" decoding="async">
+            <span class="category-copy"><strong>Nigerian Spice Blends</strong><span>Seasonings for Nigerian cooking</span></span>
+            <span class="category-arrow" aria-hidden="true">↗︎</span>
+          </a></li>
+          <li><a class="category-card category-tomatoes" href="shop.html?category=tomatoes">
+            <img src="assets/images/categories/tomato-shelf.webp" alt="" loading="lazy" decoding="async">
+            <span class="category-copy"><strong>Tomato Products</strong><span>Sachets and cans</span></span>
+            <span class="category-arrow" aria-hidden="true">↗︎</span>
+          </a></li>
+          <li><a class="category-card category-pasta" href="shop.html?category=pasta">
+            <img src="assets/images/categories/spaghetti-packs.webp" alt="" loading="lazy" decoding="async">
+            <span class="category-copy"><strong>Pasta</strong><span>Spaghetti</span></span>
+            <span class="category-arrow" aria-hidden="true">↗︎</span>
+          </a></li>
+          <li><a class="category-card category-oils" href="shop.html?category=oils">
+            <img src="assets/images/categories/cooking-oils.webp" alt="" loading="lazy" decoding="async">
+            <span class="category-copy"><strong>Cooking Oils</strong><span>Palm oil and everyday cooking oils</span></span>
+            <span class="category-arrow" aria-hidden="true">↗︎</span>
+          </a></li>
+          <li><a class="category-card category-sauces" href="shop.html?category=sauces">
+            <img src="assets/images/categories/sauces.webp" alt="" loading="lazy" decoding="async">
+            <span class="category-copy"><strong>Sauces &amp; Condiments</strong><span>Ketchup and chilli sauces</span></span>
+            <span class="category-arrow" aria-hidden="true">↗︎</span>
+          </a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="meal-section" id="meal-ideas" aria-labelledby="meal-title">
+      <div class="container section">
+        <div class="section-heading"><h2 id="meal-title">What’s on the menu?</h2></div>
+        <ul class="meal-grid">
+          <li><article class="meal-card glass">
+            <h3>Jollof night</h3>
+            <p>Cook a tomato and pepper base until it thickens, then stir in your rice and season to taste.</p>
+            <div class="meal-links"><a href="shop.html?category=tomatoes">Tomato products</a><a href="shop.html?category=spices">Cooking spices</a></div>
+            <button class="meal-add" type="button" data-meal="sachet-tomato-paste spicity thyme" hidden>Add tomato paste, Spicity and thyme</button>
+            <p class="meal-status" role="status"></p>
+          </article></li>
+          <li><article class="meal-card glass">
+            <h3>Spicy spaghetti</h3>
+            <p>Toss cooked spaghetti through a tomato sauce, then finish with chilli and a little pasta water.</p>
+            <div class="meal-links"><a href="shop.html?category=pasta">Pasta</a><a href="shop.html?category=sauces">Sauces</a></div>
+            <button class="meal-add" type="button" data-meal="spaghetti sachet-tomato-paste curry" hidden>Add spaghetti, tomato paste and curry</button>
+            <p class="meal-status" role="status"></p>
+          </article></li>
+          <li><article class="meal-card glass">
+            <h3>Pepper soup</h3>
+            <p>Season your broth, add fish or meat, and simmer until cooked through. Taste before adding extra salt.</p>
+            <div class="meal-links"><a href="shop.html?category=nigerian-spices">Nigerian blends</a><a href="shop.html?category=seasoning-cubes">Seasoning cubes</a></div>
+            <button class="meal-add" type="button" data-meal="pepper-soup-seasoning knorr" hidden>Request pepper soup blend and Knorr</button>
+            <p class="meal-status" role="status"></p>
+          </article></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section container order-section" aria-labelledby="order-title">
+      <div class="order-art"><img src="assets/images/backgrounds/grocery-basket.webp" alt="" loading="lazy" decoding="async"></div>
+      <div class="order-copy">
+        <h2 id="order-title">From the shop to your kitchen</h2>
+        <details open>
+          <summary>How do I place an order?</summary>
+          <p>Add what you want to your cart, enter your phone number and submit your request. You can also write a special request if you’re looking for something else.</p>
+        </details>
+        <details>
+          <summary>Where can I confirm prices and delivery?</summary>
+          <p>The shop confirms pack sizes, availability, prices and delivery options before you place your order.</p>
+        </details>
+        <a class="text-action" href="cart.html">View your cart <span aria-hidden="true">↗︎</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="footer-contact">
+        <h2>Let’s connect.</h2>
+        <a class="footer-contact-card" href="https://wa.me/2347039395495">
+          <span class="footer-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.8a8 8 0 0 1-11.8 7L4 20l1.2-4.1A8 8 0 1 1 20 11.8Z"/><path d="M9 8.7c.3-.3.7-.4 1 0l.8 1.5c.1.3-.1.6-.5 1 .5 1 1.4 1.8 2.5 2.4.4-.6.7-.9 1.1-.7l1.4.7c.6.3.4 1.4-.6 1.8-1.2.4-2.8-.3-4.3-1.7C8.9 12.3 8 10.3 9 8.7Z"/></svg></span>
+          <span><small>Customer care</small><strong>Chat on WhatsApp</strong><span>+234 703 939 5495</span></span>
+        </a>
+        <a class="footer-contact-card" href="https://www.google.com/maps/search/?api=1&amp;query=Relief+Market+Owerri+Imo+State+Nigeria">
+          <span class="footer-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 10c0 5-7 10-7 10S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.4"/></svg></span>
+          <span><small>Visit the shop</small><strong>Relief Market, Owerri</strong><span>Imo State, Nigeria</span></span>
+        </a>
+      </div>
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a class="brand brand-footer" href="index.html" aria-label="Madamcp Condi-Store Enterprise home">
+        <img class="brand-mark" src="assets/images/logo/madamcp-mark.webp" width="48" height="48" alt="">
+        <span class="brand-wordmark"><strong>Madamcp</strong><small>Condi-Store Enterprise</small></span>
+      </a>
+          <p>Everyday seasonings, sauces and pantry essentials for Nigerian cooking.</p>
+        </div>
+        <nav class="footer-nav" aria-label="Footer">
+          <h3>Explore</h3>
+          <a href="index.html">Home</a>
+          <a href="shop.html">Shop all</a>
+          <a href="index.html#categories">Categories</a>
+          <a href="index.html#meal-ideas">Meal ideas</a>
+          <a href="cart.html">Cart</a>
+        </nav>
+        <div class="footer-cta">
+          <h3>Let’s stock your kitchen.</h3>
+          <a class="button button-primary" href="https://wa.me/2347039395495">Message the shop <span aria-hidden="true">↗︎</span></a>
+          <address>Relief Market, Owerri<br>Imo State, Nigeria</address>
+          <a class="footer-email" href="mailto:chukasmekus@gmail.com">chukasmekus@gmail.com</a>
+        </div>
+      </div>
+      <p class="footer-bottom">© Madamcp Condi-Store Enterprise</p>
+    </div>
+  </footer>
+  <a class="whatsapp-float" href="https://wa.me/2347039395495" aria-label="Chat with Madamcp on WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.8a8 8 0 0 1-11.8 7L4 20l1.2-4.1A8 8 0 1 1 20 11.8Z"/><path d="M9 8.7c.3-.3.7-.4 1 0l.8 1.5c.1.3-.1.6-.5 1 .5 1 1.4 1.8 2.5 2.4.4-.6.7-.9 1.1-.7l1.4.7c.6.3.4 1.4-.6 1.8-1.2.4-2.8-.3-4.3-1.7C8.9 12.3 8 10.3 9 8.7Z"/></svg><span>Chat on WhatsApp <span aria-hidden="true">↗︎</span></span></a>
+</body>
+</html>

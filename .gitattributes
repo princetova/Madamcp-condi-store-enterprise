@@ -1,0 +1,9 @@
+* text=auto
+*.css text eol=lf
+*.html text eol=lf
+*.js text eol=lf
+*.json text eol=lf
+*.php text eol=lf
+*.sql text eol=lf
+*.webp binary
+*.woff binary

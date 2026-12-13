@@ -1,0 +1,50 @@
+[
+  {
+    "id": "seasonings",
+    "name": "Packaged Seasonings",
+    "description": "Spicity, Mivina, De Hero and Benni",
+    "image": "assets/images/categories/seasonings.webp"
+  },
+  {
+    "id": "spices",
+    "name": "Cooking Spices",
+    "description": "Curry, thyme and all-purpose blends",
+    "image": "assets/images/categories/spices.webp"
+  },
+  {
+    "id": "seasoning-cubes",
+    "name": "Seasoning Cubes",
+    "description": "Maggi Star and Knorr",
+    "image": "assets/images/categories/seasoning-cubes.webp"
+  },
+  {
+    "id": "nigerian-spices",
+    "name": "Nigerian Spice Blends",
+    "description": "Seasonings for Nigerian cooking",
+    "image": "assets/images/categories/nigerian-spices.webp"
+  },
+  {
+    "id": "tomatoes",
+    "name": "Tomato Products",
+    "description": "Sachets and cans",
+    "image": "assets/images/categories/tomato-shelf.webp"
+  },
+  {
+    "id": "pasta",
+    "name": "Pasta",
+    "description": "Spaghetti",
+    "image": "assets/images/categories/spaghetti-packs.webp"
+  },
+  {
+    "id": "oils",
+    "name": "Cooking Oils",
+    "description": "Palm oil and everyday cooking oils",
+    "image": "assets/images/categories/cooking-oils.webp"
+  },
+  {
+    "id": "sauces",
+    "name": "Sauces & Condiments",
+    "description": "Ketchup and chilli sauces",
+    "image": "assets/images/categories/sauces.webp"
+  }
+]

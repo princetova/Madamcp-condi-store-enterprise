@@ -1,0 +1,41 @@
+:root {
+  --red: #ad152c;
+  --red-dark: #ad152c;
+  --white: #ffffff;
+  --yellow: #ffea00;
+  --ink: #000000;
+  --muted: #454545;
+  --line: #dddddd;
+  --display-font: Georgia, 'Times New Roman', serif;
+  --body-font: system-ui, sans-serif;
+}
+
+@font-face {
+  font-family: Playfair;
+  src: url("../fonts/playfair-bold.woff") format("woff");
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: Playfair;
+  src: url("../fonts/playfair-italic.woff") format("woff");
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "DM Sans";
+  src: url("../fonts/dm-sans-regular.woff") format("woff");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "DM Sans";
+  src: url("../fonts/dm-sans-bold.woff") format("woff");
+  font-weight: 700;
+  font-display: swap;
+}
+:root {
+  --display-font: Playfair, Georgia, "Times New Roman", serif;
+  --body-font: "DM Sans", system-ui, sans-serif;
+}

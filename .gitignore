@@ -1,0 +1,20 @@
+# Server credentials and local databases
+/server/config.php
+.env
+.env.*
+!.env.example
+*.sqlite
+*.sqlite3
+*.db
+*.sql.gz
+*.log
+*.bak
+
+# Local editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Downloadable releases
+*.zip

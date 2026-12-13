@@ -1,0 +1,841 @@
+{
+  "sources": {
+    "fda": [
+      "FDA · Sodium and packaged foods",
+      "https://www.fda.gov/Food/ResourcesForYou/Consumers/ucm315393.htm"
+    ],
+    "label": [
+      "FDA · Understanding the Nutrition Facts label",
+      "https://www.fda.gov/media/128875/download"
+    ],
+    "fmn": [
+      "Flour Mills of Nigeria · Golden Penny pasta range",
+      "https://www.fmnplc.com/reports/2023%20_Flour%20Mill%20of%20Nigeria_Sustainability%20Report.pdf#page=13"
+    ],
+    "pasta": [
+      "University of California Press · Food history and dried pasta in Italy",
+      "https://www.degruyterbrill.com/document/doi/10.1525/9780520944718-002/pdf"
+    ],
+    "grain": [
+      "USDA · Enriched pasta and whole-grain alternatives",
+      "https://fns-prod.azureedge.us/sites/default/files/resource-files/PastaEnrichedMacaroni.pdf"
+    ],
+    "tomato": [
+      "Encyclopaedia Britannica · Tomato",
+      "https://www.britannica.com/plant/tomato"
+    ],
+    "horti": [
+      "HortiNigeria / IFDC · Tomato processing and brands in Nigeria",
+      "https://ifdc.org/wp-content/uploads/2024/01/Scoping-and-Mapping-of-Postharvest-Losses-HortiNigeria.pdf#page=21"
+    ],
+    "aace": [
+      "AACE Foods · Nigerian seasoning range",
+      "https://shop.aacefoods.com/where-to-buy/"
+    ],
+    "allpurpose": [
+      "AACE Foods · All-purpose seasoning ingredients",
+      "https://shop.aacefoods.com/product/all-purpose-seasoning-per-kg/"
+    ],
+    "suya": [
+      "AACE Foods · Suya spice and how to use it",
+      "https://shop.aacefoods.com/product/suya-spice-x12/"
+    ],
+    "maggi": [
+      "Nestlé · Maggi brand history",
+      "https://www.nestle.com/brands/food-snacks/maggi"
+    ],
+    "maggiNG": [
+      "Nestlé · Manufacturing history in Nigeria",
+      "https://www.nestle.com/sites/default/files/asset-library/documents/library/events/2011-nigeria-factory-opening/manufacturing-operations-in-nigeria.pdf"
+    ],
+    "knorr": [
+      "Unilever · Knorr brand history",
+      "https://www.unilever.com/brands/foods/knorr/"
+    ],
+    "knorrNG": [
+      "Knorr Nigeria · Chicken cubes",
+      "https://www.knorr.com/ng/p/chicken-cubes.html/06154000012809"
+    ],
+    "heinz": [
+      "Heinz · Company history",
+      "https://www.heinz.com/our-story"
+    ],
+    "jollof": [
+      "Smithsonian Magazine · West African cooking and jollof rice",
+      "https://www.smithsonianmag.com/arts-culture/americas-best-new-restaurant-celebrates-the-flavors-of-west-africa-180984531/"
+    ],
+    "hausa": [
+      "Nigerian English: Lexis and Discourse · Suya and pepper soup",
+      "https://www.asau.ru/files/pdf/1926986.pdf#page=137"
+    ],
+    "thyme": [
+      "Encyclopaedia Britannica · Thyme",
+      "https://www.britannica.com/plant/thyme"
+    ],
+    "curry": [
+      "Encyclopaedia Britannica · Curry",
+      "https://www.britannica.com/topic/curry"
+    ],
+    "palm": [
+      "Encyclopaedia Britannica · Palm oil",
+      "https://www.britannica.com/topic/palm-oil"
+    ],
+    "deRica": [
+      "Al Jazeera · De Rica’s history and its role in Nigerian cooking",
+      "https://www.aljazeera.com/features/2025/8/23/how-nigerians-reinvented-an-italian-tinned-tomato-brand"
+    ]
+  },
+  "licensed": {
+    "pasta": {
+      "title": "Penne and fusilli",
+      "note": "Ridged tubes and spirals hold chunky sauces differently from long strands.",
+      "image": "pasta-shapes",
+      "credit": "Rubel Das · CC0 1.0 · resized to WebP",
+      "file": "Fusilli_and_Penne_Pasta.jpg",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "diced": {
+      "title": "Diced tomatoes",
+      "note": "Small pieces retain some texture in a quick stew or pasta sauce.",
+      "image": "diced-tomato",
+      "credit": "Robert Loescher · CC BY-SA 4.0 · resized to WebP",
+      "file": "Diced_tomatoes.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "curry": {
+      "title": "Curry powder",
+      "note": "The blend’s colour, heat and aroma change with its spice mix.",
+      "image": "curry-powder",
+      "credit": "Edithobayaa1 · CC BY-SA 4.0 · resized to WebP",
+      "file": "Curry_powder.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "cube": {
+      "title": "Bouillon cubes",
+      "note": "A compact stock format. Common flavour styles include chicken, beef and vegetable.",
+      "image": "bouillon",
+      "credit": "Corn cheese · CC0 1.0 · resized to WebP",
+      "file": "Bouillon_cube.jpg",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "suya": {
+      "title": "Suya skewers",
+      "note": "A serving example of the grilled meat that yaji-style spice is made for.",
+      "image": "suya-grill",
+      "credit": "MOIBARDE · CC BY-SA 4.0 · resized to WebP",
+      "file": "Suya_meat.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "thyme": {
+      "title": "Fresh thyme",
+      "note": "Whole sprigs have a different texture from dried leaves in a jar or sachet.",
+      "image": "thyme-bunch",
+      "credit": "Richard North · CC BY 2.0 · resized to WebP",
+      "file": "Bunch_of_thyme.jpg",
+      "license": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    "palm": {
+      "title": "Bottled palm oil",
+      "note": "A comparison of the bottled red oil style. Check the label for how it was processed.",
+      "image": "palm-oil",
+      "credit": "Rare Grace · CC BY-SA 4.0 · resized to WebP",
+      "file": "Palm_Oil_in_bottle.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "ketchup": {
+      "title": "Ketchup noodles",
+      "note": "A serving example for using tomato ketchup in a pasta or noodle sauce.",
+      "image": "ketchup-noodles",
+      "credit": "ProjectManhattan · CC BY-SA 3.0 · resized to WebP",
+      "file": "Tomato_ketchup_noodle.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+  },
+  "entries": {
+    "spaghetti": {
+      "word": "Twirl",
+      "maker": "Golden Penny · Flour Mills of Nigeria",
+      "intro": "Long strands for tomato-rich sauces, peppery stir-fries and Nigerian-style jollof spaghetti.",
+      "origin": "Long dried pasta has a documented history in Italy, with medieval Sicily an early centre of production. Spaghetti is one of the strand shapes that grew out of that tradition.",
+      "pack": "The pack shown is Golden Penny. Flour Mills of Nigeria lists Spaghetti, thinner Spaghettini and pasta Twists in its range. The pack label is the best guide to the exact ingredients and manufacturing details.",
+      "nutrition": "Plain wheat pasta provides carbohydrate and some protein. A whole-wheat version generally has more fibre than refined pasta. Check the pack for wheat, serving size and any enrichment.",
+      "use": "Cook until just firm, then toss through a tomato and pepper base. Reserve a splash of pasta water to loosen the sauce.",
+      "refs": [
+        "pasta",
+        "fmn",
+        "grain"
+      ],
+      "related": [
+        "macaroni",
+        "sachet-tomato-paste"
+      ],
+      "example": "pasta",
+      "art": "pasta",
+      "styles": [
+        [
+          "Spaghettini",
+          "Thinner strands suit a lighter coating of sauce."
+        ],
+        [
+          "Whole-wheat spaghetti",
+          "A nuttier strand made with whole-grain flour. Compare fibre on the pack."
+        ],
+        [
+          "Penne or twists",
+          "Short shapes hold chunky sauces in ridges or grooves."
+        ]
+      ]
+    },
+    "macaroni": {
+      "word": "Scoop",
+      "maker": "Golden Penny · Flour Mills of Nigeria",
+      "intro": "Short tubes for saucy one-pot dinners, pasta salads and baked dishes.",
+      "origin": "Macaroni belongs to the Italian dried-pasta tradition. The short tube shape holds sauce inside, which makes it especially useful in a bake or thick stew.",
+      "pack": "Flour Mills of Nigeria lists Golden Penny Macaroni alongside Spaghetti and Twists. The image shows the Golden Penny pack.",
+      "nutrition": "Wheat macaroni supplies carbohydrate and some protein. Check the ingredients for wheat, and the label for fibre and any added nutrients.",
+      "use": "Mix with tomato sauce and cooked vegetables, or fold into a cheesy bake.",
+      "refs": [
+        "pasta",
+        "fmn",
+        "grain"
+      ],
+      "related": [
+        "spaghetti",
+        "canned-tomatoes"
+      ],
+      "example": "pasta",
+      "art": "pasta",
+      "styles": [
+        [
+          "Elbow macaroni",
+          "Short, curved tubes work well in baked pasta."
+        ],
+        [
+          "Straight macaroni",
+          "Short straight tubes are easy to scoop into a saucy meal."
+        ],
+        [
+          "Whole-wheat macaroni",
+          "A whole-grain option with a more pronounced wheat flavour."
+        ]
+      ]
+    },
+    "sachet-tomato-paste": {
+      "word": "Tomato",
+      "maker": "De Rica · pack pictured",
+      "intro": "A concentrated tomato base for stew, jollof and rich pasta sauce.",
+      "origin": "Tomatoes originated in the Americas and became central to many cuisines after spreading around the world. Concentrating the pulp makes it practical to use a little at a time in a sauce.",
+      "pack": "De Rica is the label shown. Its story runs from Italian canned tomatoes to a place in Nigerian kitchens. Nigeria also has processors selling tomato products under labels such as Gino and Sonia.",
+      "nutrition": "Tomatoes contain potassium and the red pigment lycopene. Concentration and added ingredients vary, so compare sodium and check whether the sachet says tomato paste or tomato mix.",
+      "use": "Fry a spoonful briefly with onions before adding stock or blended pepper. This gives the tomato base time to develop flavour.",
+      "refs": [
+        "tomato",
+        "deRica",
+        "horti",
+        "label"
+      ],
+      "related": [
+        "canned-tomatoes",
+        "ketchup"
+      ],
+      "example": "diced",
+      "art": "tomato",
+      "styles": [
+        [
+          "Plain tomato paste",
+          "Check for a short ingredient list if you want full control over seasoning."
+        ],
+        [
+          "Tomato mix",
+          "A recipe may include other ingredients alongside tomato. Compare labels."
+        ],
+        [
+          "Double concentrate",
+          "A thicker, stronger paste. Add a little first and taste."
+        ]
+      ]
+    },
+    "canned-tomatoes": {
+      "word": "Tomato",
+      "maker": "Assorted brands · reference photo",
+      "intro": "Ready-to-use tomatoes with more body and texture for sauce, stew and soups.",
+      "origin": "Tomatoes are native to the Americas. Canning made them a practical pantry ingredient, and different cuts give cooks different levels of texture.",
+      "pack": "The photo shows multiple brands and is a reference. Ask the shop which brand, cut and tin size it can supply.",
+      "nutrition": "Tomatoes contribute potassium and lycopene. Compare the sodium on canned products, particularly when the recipe also uses stock cubes.",
+      "use": "Choose whole peeled tomatoes to crush by hand, diced tomatoes for distinct pieces or crushed tomatoes for a quicker sauce.",
+      "refs": [
+        "tomato",
+        "fda"
+      ],
+      "related": [
+        "sachet-tomato-paste",
+        "ketchup"
+      ],
+      "example": "diced",
+      "art": "tomato",
+      "styles": [
+        [
+          "Whole peeled",
+          "Crush by hand for an uneven, chunky texture."
+        ],
+        [
+          "Diced",
+          "Ready-cut pieces work well when you want visible chunks."
+        ],
+        [
+          "Crushed",
+          "A smoother starting point for sauce or soup."
+        ]
+      ]
+    },
+    "spicity": {
+      "word": "Spice",
+      "maker": "SpiCity · pack pictured",
+      "intro": "A stew and jollof seasoning powder with an easy place in the tomato base.",
+      "origin": "The label shown is the Stew & Jollof version. Jollof is a West African rice tradition with different local styles, and prepared blends are one way cooks build flavour into the base.",
+      "pack": "SpiCity is printed on the pictured pack. Use the current label to confirm the manufacturer and flavour variant.",
+      "nutrition": "This is primarily a flavouring, used in small portions. Compare sodium per serving against other blends and check the ingredient list before adding salt.",
+      "use": "Start with a little in the cooking base. Let it simmer and taste before adding more.",
+      "refs": [
+        "jollof",
+        "fda"
+      ],
+      "related": [
+        "mivina",
+        "jollof-seasoning"
+      ],
+      "example": "curry",
+      "styles": [
+        [
+          "Stew and jollof powder",
+          "A blend designed for tomato and rice bases."
+        ],
+        [
+          "Chicken seasoning",
+          "A stock-style alternative for cooking liquid."
+        ],
+        [
+          "All-purpose blend",
+          "A flexible option for recipes beyond rice and stew."
+        ]
+      ]
+    },
+    "mivina": {
+      "word": "Season",
+      "maker": "Mivina · pack pictured",
+      "intro": "Chicken-flavoured seasoning for rice, broth and everyday stew.",
+      "origin": "Chicken-flavoured powders bring stock-style flavour without making a separate stock. Mivina’s pictured pack is labelled Chicken Seasoning.",
+      "pack": "The photo identifies the brand and flavour. Ask for the actual pack if you need its factory, country or importer details.",
+      "nutrition": "Check serving size, sodium and any allergen statements. A chicken flavour label alone does not establish whether a blend suits a particular diet.",
+      "use": "Dissolve a little in the cooking liquid and taste the broth before adding another seasoning.",
+      "refs": [
+        "fda",
+        "label"
+      ],
+      "related": [
+        "de-hero",
+        "benni"
+      ],
+      "example": "cube",
+      "styles": [
+        [
+          "Chicken powder",
+          "Dissolves quickly in the cooking liquid."
+        ],
+        [
+          "Chicken cubes",
+          "A compact format to crumble into a pot."
+        ],
+        [
+          "Vegetable stock powder",
+          "An alternative if the label meets your dietary needs."
+        ]
+      ]
+    },
+    "de-hero": {
+      "word": "Season",
+      "maker": "De Hero · pack pictured",
+      "intro": "Powdered chicken-flavoured stock for rice, soups and sauces.",
+      "origin": "Powdered stock is a dry pantry form that disperses into cooking liquid. The pack shown identifies this De Hero variety as chicken-flavoured stock.",
+      "pack": "The supplied image shows the front of the sachet. Country, producer and exact ingredients should be checked on the full label.",
+      "nutrition": "Sodium and allergens can vary by stock blend. Measure a small amount and check the label if combining it with cubes or salted stock.",
+      "use": "Whisk into water for a cooking base, or stir into a stew and adjust to taste.",
+      "refs": [
+        "fda"
+      ],
+      "related": [
+        "benni",
+        "mivina"
+      ],
+      "example": "cube",
+      "styles": [
+        [
+          "Chicken stock powder",
+          "Easy to measure into cooking liquid."
+        ],
+        [
+          "Stock cubes",
+          "Convenient for using part of a cube at a time."
+        ],
+        [
+          "Liquid stock",
+          "Already hydrated. Reduce the other liquids in the recipe as needed."
+        ]
+      ]
+    },
+    "benni": {
+      "word": "Season",
+      "maker": "Benny · spelling on the pictured pack",
+      "intro": "Chicken-flavoured stock powder for everyday cooking.",
+      "origin": "The card name follows the shop catalogue. The supplied photo reads Benny and describes a powdered chicken-flavoured stock.",
+      "pack": "Benny is the name visible on the packaging. Verify the current pack before relying on maker or origin details.",
+      "nutrition": "Check sodium and allergens on the actual sachet. Stock powder adds concentrated flavour at a small serving size.",
+      "use": "Use a little in rice, soups or sauce, especially when starting from water rather than a prepared stock.",
+      "refs": [
+        "fda"
+      ],
+      "related": [
+        "de-hero",
+        "knorr"
+      ],
+      "example": "cube",
+      "styles": [
+        [
+          "Chicken stock powder",
+          "Use a little at a time and taste the dish."
+        ],
+        [
+          "Reduced-sodium stock",
+          "Compare labels at the same serving size."
+        ],
+        [
+          "Stock concentrate",
+          "A paste or liquid that can be diluted as needed."
+        ]
+      ]
+    },
+    "curry": {
+      "word": "Curry",
+      "maker": "Tiger · pack pictured",
+      "intro": "An aromatic spice blend for rice, chicken and tomato sauces.",
+      "origin": "Curry describes a wide family of dishes and seasoning styles. Curry powder is a blend whose formula varies by producer. The pictured Tiger pack is labelled Curry Masala.",
+      "pack": "The package photo identifies its brand and style. Compare a plain curry powder, a spicier masala and other blends by ingredient list.",
+      "nutrition": "Curry brings aroma at the small amounts used in cooking. Check the label for added salt and allergens, which differ by blend.",
+      "use": "Stir a little into hot oil with onions before adding liquid, taking care not to scorch the powder.",
+      "refs": [
+        "curry",
+        "aace",
+        "fda"
+      ],
+      "related": [
+        "thyme",
+        "mixed-spices"
+      ],
+      "example": "curry",
+      "styles": [
+        [
+          "Mild curry powder",
+          "Choose a gentler blend when cooking for mixed tastes."
+        ],
+        [
+          "Hot curry blend",
+          "Check peppers and heat level on the label."
+        ],
+        [
+          "Curry paste",
+          "A moist aromatic base with ingredients that vary by style."
+        ]
+      ]
+    },
+    "thyme": {
+      "word": "Thyme",
+      "maker": "Tiger · pack pictured",
+      "intro": "An earthy herb for stew, roast chicken and tomato-based dishes.",
+      "origin": "Common thyme is associated with the Mediterranean and is now used in cooking around the world. Drying makes the leaves easy to store and measure.",
+      "pack": "The Tiger examples show two package formats. Confirm whether the shop has a sachet, jar or another brand.",
+      "nutrition": "Thyme is normally used in small amounts for flavour. If you want plain thyme, check that the ingredients list contains only the herb.",
+      "use": "Sprinkle dried thyme into a stew early enough for the flavour to open up. Add fresh sprigs to stock and remove the stems before serving.",
+      "refs": [
+        "thyme",
+        "aace"
+      ],
+      "related": [
+        "curry",
+        "all-purpose-seasoning"
+      ],
+      "example": "thyme",
+      "styles": [
+        [
+          "Dried thyme",
+          "Loose leaves or sachets are convenient for the pantry."
+        ],
+        [
+          "Fresh sprigs",
+          "Useful in stock and sauces. Lift out the stems before serving."
+        ],
+        [
+          "Ground thyme",
+          "A fine powder that disperses into dry rubs and blends."
+        ]
+      ]
+    },
+    "mixed-spices": {
+      "word": "Blend",
+      "maker": "Bakyam · nokoss blend in the reference photo",
+      "intro": "A mixed seasoning to explore when you want several aromatics in one blend.",
+      "origin": "Mixed spices is a broad label. The reference photo shows a dried nokoss-style blend, one example of how a pre-mixed aromatic base can be packaged.",
+      "pack": "The photo is a Bakyam nokoss example. Other mixed-spice products can use very different herbs and peppers, so ask which blend is available.",
+      "nutrition": "Check the ingredients rather than assuming two blends have the same salt level, heat or allergens.",
+      "use": "Taste or smell the blend first. Try a little with onions before deciding whether the dish needs extra garlic or pepper.",
+      "refs": [
+        "aace",
+        "allpurpose",
+        "fda"
+      ],
+      "related": [
+        "curry",
+        "all-purpose-seasoning"
+      ],
+      "example": "curry",
+      "styles": [
+        [
+          "Nokoss-style blend",
+          "An aromatic blend that can include herbs, peppers or other aromatics."
+        ],
+        [
+          "Curry blend",
+          "A family of spice mixes with different heat levels."
+        ],
+        [
+          "All-purpose blend",
+          "A broad seasoning for multiple dishes. Check added salt."
+        ]
+      ]
+    },
+    "all-purpose-seasoning": {
+      "word": "Blend",
+      "maker": "AACE Foods · pack pictured",
+      "intro": "An everyday powder for meat, noodles, rice and vegetables.",
+      "origin": "AACE Foods produces a range of spice mixes and seasonings in Nigeria. Its all-purpose blend is designed to work across several dishes rather than one recipe.",
+      "pack": "AACE Foods lists salt, pepper, garlic powder, onion powder and paprika for one of its all-purpose formats. Check the pictured 10 g-style format or current pack for its own ingredient list.",
+      "nutrition": "This blend is used in small portions. Since some formats contain added salt, compare sodium and season the dish gradually.",
+      "use": "Try it in stir-fried vegetables, a tomato base or a marinade for grilled chicken.",
+      "refs": [
+        "aace",
+        "allpurpose",
+        "fda"
+      ],
+      "related": [
+        "mixed-spices",
+        "spicity"
+      ],
+      "example": "curry",
+      "styles": [
+        [
+          "Powder",
+          "Easy to distribute across rice, sauces and vegetables."
+        ],
+        [
+          "Coarse blend",
+          "Useful when you want a visible herb or spice texture."
+        ],
+        [
+          "Salt-free blend",
+          "Lets you add salt separately. Verify the ingredients."
+        ]
+      ]
+    },
+    "maggi-star": {
+      "word": "Stock",
+      "maker": "Maggi · Nestlé",
+      "intro": "A compact seasoning cube for rice, sauces and traditional soups.",
+      "origin": "Julius Maggi began developing convenient cooking products in the 1880s. Nestlé documents a long history of adapting Maggi seasonings for Nigerian cooking.",
+      "pack": "The image shows the Maggi Star pack. Pack count, ingredients and any fortification can vary by market and format, so read the current label.",
+      "nutrition": "Cubes add concentrated flavour and may contribute substantial sodium relative to their serving size. Compare the serving and check any nutrition claims on the pack.",
+      "use": "Crumble part of a cube into hot cooking liquid, then taste before adding salt.",
+      "refs": [
+        "maggi",
+        "maggiNG",
+        "fda"
+      ],
+      "related": [
+        "knorr",
+        "de-hero"
+      ],
+      "example": "cube",
+      "styles": [
+        [
+          "Original seasoning cube",
+          "The pictured Star format."
+        ],
+        [
+          "Chicken-style cube",
+          "Check the flavour and ingredients on the exact pack."
+        ],
+        [
+          "Stock powder",
+          "A measuring option when you need less than a whole cube."
+        ]
+      ]
+    },
+    "knorr": {
+      "word": "Stock",
+      "maker": "Knorr · Unilever",
+      "intro": "Chicken stock cubes for cooking liquid, rice and sauces.",
+      "origin": "Unilever traces the Knorr brand to Carl Heinrich Knorr in Heilbronn, Germany, in 1838. The brand now sells stock in formats that include cubes, powders and jellies.",
+      "pack": "The photo shows Knorr Chicken Cubes. Knorr Nigeria publishes a listing for the chicken variant, while the actual pack identifies size and ingredients.",
+      "nutrition": "Compare sodium per cube or per serving and check allergen information on the package. Chicken flavour and vegetarian suitability are product-specific.",
+      "use": "Dissolve a little in a pot of rice or whisk it into water for a quick cooking stock.",
+      "refs": [
+        "knorr",
+        "knorrNG",
+        "fda"
+      ],
+      "related": [
+        "maggi-star",
+        "mivina"
+      ],
+      "example": "cube",
+      "styles": [
+        [
+          "Chicken cubes",
+          "The pictured variety for chicken-style stock."
+        ],
+        [
+          "Beef-style cubes",
+          "Compare the label if substituting in a stronger stew."
+        ],
+        [
+          "Vegetable stock",
+          "Check the label for ingredients and dietary suitability."
+        ]
+      ]
+    },
+    "suya-seasoning": {
+      "word": "Grill",
+      "maker": "AACE Foods · pack pictured",
+      "intro": "A peppery rub for grilled meat, fish or vegetables.",
+      "origin": "Suya is closely associated with Hausa grilled meat traditions and is a well-known street food in Nigeria. Yaji-style blends are used to season the skewers.",
+      "pack": "AACE Foods describes its Suya Spice as a West African-style blend. Different yaji recipes may use groundnut, so check the label if peanut allergy matters.",
+      "nutrition": "A rub adds flavour in small portions. Sodium and allergen content depend on the recipe and the exact pack.",
+      "use": "Coat the skewers lightly before cooking, then serve with sliced onion or a separate pinch of spice.",
+      "refs": [
+        "hausa",
+        "suya",
+        "fda"
+      ],
+      "related": [
+        "pepper-soup-seasoning",
+        "mixed-spices"
+      ],
+      "example": "suya",
+      "styles": [
+        [
+          "Traditional yaji-style rub",
+          "Groundnut is used in some recipes, so check for peanuts."
+        ],
+        [
+          "Milder rub",
+          "Look for a blend with less chilli if serving a crowd."
+        ],
+        [
+          "Extra-hot rub",
+          "Start with less and add more at serving."
+        ]
+      ]
+    },
+    "pepper-soup-seasoning": {
+      "word": "Broth",
+      "maker": "Freshola Foods · pack pictured",
+      "intro": "An aromatic base for Nigerian fish, chicken or goat pepper soup.",
+      "origin": "Pepper soup is a light, peppery broth found in Nigerian cooking. Spices and proteins vary by household and region.",
+      "pack": "The supplied reference photo shows a Freshola Foods Peppersoup Spice pouch. Confirm the ingredient list and exact pack before buying.",
+      "nutrition": "The blend is used for aroma. The broth and meat or fish account for much of the finished dish’s nutrition. Check sodium and allergens on the spice pouch.",
+      "use": "Simmer a little in broth with your choice of protein until cooked through, then taste and adjust.",
+      "refs": [
+        "hausa",
+        "aace",
+        "fda"
+      ],
+      "related": [
+        "suya-seasoning",
+        "knorr"
+      ],
+      "example": "cube",
+      "styles": [
+        [
+          "Fish pepper soup blend",
+          "Choose a blend and serving strength that suit a lighter broth."
+        ],
+        [
+          "Meat pepper soup blend",
+          "Works with richer stocks such as goat or chicken."
+        ],
+        [
+          "Whole soup spices",
+          "An option for cooks who prefer to make and strain their own blend."
+        ]
+      ]
+    },
+    "jollof-seasoning": {
+      "word": "Jollof",
+      "maker": "Mr. Chef · pack pictured",
+      "intro": "A rice seasoning for the tomato and pepper base that gives jollof its character.",
+      "origin": "Jollof is shared across West Africa, with local approaches to rice, heat and aromatics. Nigerian versions are one part of that broader culinary tradition.",
+      "pack": "The reference pack says Mr. Chef Jollof Rice Seasoning Powder. Check the label or ask the shop to confirm the supplier and pack size.",
+      "nutrition": "This powder supplies flavour rather than the main nutrients of a rice dish. Check salt and any allergens and adjust the added seasoning to taste.",
+      "use": "Build the tomato base first, then add a little seasoning before the rice goes in.",
+      "refs": [
+        "jollof",
+        "fda"
+      ],
+      "related": [
+        "spicity",
+        "sachet-tomato-paste"
+      ],
+      "example": "diced",
+      "styles": [
+        [
+          "Jollof rice powder",
+          "A dry blend meant for the cooking base."
+        ],
+        [
+          "Jollof tomato seasoning mix",
+          "Combines tomato flavour and seasoning in one format."
+        ],
+        [
+          "Plain tomato paste and individual spices",
+          "Lets you control your own mix of salt and heat."
+        ]
+      ]
+    },
+    "palm-oil": {
+      "word": "Oil",
+      "maker": "Red palm oil · pack pictured",
+      "intro": "A strongly coloured cooking oil for dishes where palm oil is part of the flavour.",
+      "origin": "Palm oil comes from the flesh of the oil palm fruit. The African oil palm originated in West Africa, where palm oil has a long history in cooking.",
+      "pack": "The photo shows a red palm oil bottle. The oil’s exact origin, processing and producer should be confirmed from the current bottle or supplier.",
+      "nutrition": "Oil supplies fat and energy. Palm oil contains saturated fat. Use the pack to compare serving size and saturated fat with other oils.",
+      "use": "Use it for recipes such as egusi or vegetable soup where its colour and flavour are part of the dish.",
+      "refs": [
+        "palm",
+        "label"
+      ],
+      "related": [
+        "vegetable-oil",
+        "pepper-soup-seasoning"
+      ],
+      "example": "palm",
+      "styles": [
+        [
+          "Red palm oil",
+          "An earthy, strongly coloured option used in traditional soups."
+        ],
+        [
+          "Refined palm oil",
+          "A different processing style. Check the bottle for its intended use."
+        ],
+        [
+          "Palm olein",
+          "A more liquid fraction used as a cooking oil."
+        ]
+      ]
+    },
+    "vegetable-oil": {
+      "word": "Oil",
+      "maker": "Golden Terra · pack pictured",
+      "intro": "An everyday cooking oil option for pan-frying, sautéing and quick sauces.",
+      "origin": "Vegetable oil is a broad name for oils pressed or extracted from plants. The source plant and refining affect how the oil tastes and cooks.",
+      "pack": "Golden Terra is the label in the image. Check the ingredient list for the source oil, especially if comparing a blend with a single-source oil.",
+      "nutrition": "Cooking oils provide fat and energy. The balance of saturated and unsaturated fat depends on the ingredients, so compare the nutrition panels by equal serving size.",
+      "use": "Use the oil best suited to the planned cooking method. For shallow frying, follow the pack’s usage guidance.",
+      "refs": [
+        "label"
+      ],
+      "related": [
+        "palm-oil",
+        "canned-tomatoes"
+      ],
+      "example": "palm",
+      "styles": [
+        [
+          "Soybean oil",
+          "One possible single-source vegetable oil."
+        ],
+        [
+          "Sunflower oil",
+          "Another single-source option. Check the processing and recommended use."
+        ],
+        [
+          "Vegetable oil blend",
+          "Uses more than one oil, as listed on the label."
+        ]
+      ]
+    },
+    "ketchup": {
+      "word": "Tomato",
+      "maker": "Heinz · pack pictured",
+      "intro": "A sweet-tangy tomato condiment for dipping, burgers and sandwiches.",
+      "origin": "Heinz says its tomato ketchup reached US shelves in 1876. Bottled tomato ketchup later became a widely used table condiment.",
+      "pack": "The product photo shows Heinz. Other brands can differ in sweetness, texture, salt level and bottle size.",
+      "nutrition": "Compare added sugars and sodium per serving where the label lists them. The typical condiment serving is smaller than a serving of tomato sauce.",
+      "use": "Try a little as a dip or blend it with chilli garlic sauce for extra heat.",
+      "refs": [
+        "heinz",
+        "label"
+      ],
+      "related": [
+        "chilli-garlic-sauce",
+        "sachet-tomato-paste"
+      ],
+      "example": "ketchup",
+      "art": "tomato",
+      "styles": [
+        [
+          "Original tomato ketchup",
+          "A classic sweet-tangy condiment."
+        ],
+        [
+          "Reduced-sugar ketchup",
+          "Compare added sugars per serving rather than by bottle size."
+        ],
+        [
+          "Spicy ketchup",
+          "Includes chilli or another heat source. Check the label."
+        ]
+      ]
+    },
+    "chilli-garlic-sauce": {
+      "word": "Chilli",
+      "maker": "Rizwan · packaging reference",
+      "intro": "Pepper heat and garlic for dipping, stir-fries and finishing a dish.",
+      "origin": "Chilli-garlic sauces combine heat with garlic aromatics. They come in smooth, coarse and vinegar-forward styles, depending on the recipe.",
+      "pack": "The supplied image shows a Rizwan packaging design. It illustrates the sauce style, and the actual stocked brand or manufacturer should be confirmed.",
+      "nutrition": "Compare sodium and any added sugar, and check the ingredient list for allergens. Heat level is taste information and can vary by formula.",
+      "use": "Start with a small amount in a noodle or pasta sauce. Taste before adding more.",
+      "refs": [
+        "fda",
+        "label"
+      ],
+      "related": [
+        "ketchup",
+        "curry"
+      ],
+      "example": "ketchup",
+      "styles": [
+        [
+          "Smooth chilli garlic sauce",
+          "Easy to drizzle or mix into a pan sauce."
+        ],
+        [
+          "Coarse chilli garlic sauce",
+          "Visible chilli pieces give a different texture."
+        ],
+        [
+          "Sweet chilli sauce",
+          "A sweeter alternative. Compare sugar and heat before substituting."
+        ]
+      ]
+    }
+  }
+}

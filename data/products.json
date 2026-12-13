@@ -1,0 +1,171 @@
+[
+  {
+    "name": "Spicity",
+    "category": "seasonings",
+    "id": "spicity",
+    "description": "A packaged seasoning to explore for rice dishes, sauces and stews.",
+    "image": "assets/images/products/spicity-960.webp",
+    "imageSources": "assets/images/products/spicity-480.webp 405w, assets/images/products/spicity-960.webp 809w, assets/images/products/8k/spicity.webp 6474w"
+  },
+  {
+    "name": "Mivina",
+    "category": "seasonings",
+    "id": "mivina",
+    "image": "assets/images/products/mivina-960.webp",
+    "imageSources": "assets/images/products/mivina-480.webp 408w, assets/images/products/mivina-960.webp 816w, assets/images/products/8k/mivina.webp 6528w"
+  },
+  {
+    "name": "De Hero",
+    "category": "seasonings",
+    "id": "de-hero",
+    "image": "assets/images/products/de-hero-960.webp",
+    "imageSources": "assets/images/products/de-hero-480.webp 354w, assets/images/products/de-hero-960.webp 707w, assets/images/products/8k/de-hero.webp 5657w"
+  },
+  {
+    "name": "Benni",
+    "category": "seasonings",
+    "id": "benni",
+    "image": "assets/images/products/benni-960.webp",
+    "imageSources": "assets/images/products/benni-480.webp 417w, assets/images/products/benni-960.webp 834w, assets/images/products/8k/benni.webp 6674w"
+  },
+  {
+    "name": "Curry",
+    "category": "spices",
+    "id": "curry",
+    "description": "Use curry seasoning as a starting point for rice, chicken or sauces.",
+    "image": "assets/images/products/curry-960.webp",
+    "imageSources": "assets/images/products/curry-480.webp 480w, assets/images/products/curry-960.webp 960w, assets/images/products/8k/curry.webp 7680w"
+  },
+  {
+    "name": "Thyme",
+    "category": "spices",
+    "id": "thyme",
+    "description": "Pair thyme with a tomato base, stock or stew.",
+    "image": "assets/images/products/thyme-960.webp",
+    "imageSources": "assets/images/products/thyme-480.webp 480w, assets/images/products/thyme-960.webp 960w, assets/images/products/8k/thyme.webp 7680w"
+  },
+  {
+    "name": "Mixed Spices",
+    "category": "spices",
+    "id": "mixed-spices",
+    "image": "assets/images/products/mixed-spices-960.webp",
+    "imageSources": "assets/images/products/mixed-spices-480.webp 384w, assets/images/products/mixed-spices-960.webp 768w, assets/images/products/8k/mixed-spices.webp 6142w"
+  },
+  {
+    "name": "All-Purpose Seasoning",
+    "category": "spices",
+    "id": "all-purpose-seasoning",
+    "image": "assets/images/products/all-purpose-seasoning-960.webp",
+    "imageSources": "assets/images/products/all-purpose-seasoning-480.webp 384w, assets/images/products/all-purpose-seasoning-960.webp 768w, assets/images/products/8k/all-purpose-seasoning.webp 6144w"
+  },
+  {
+    "name": "Maggi Star",
+    "category": "seasoning-cubes",
+    "id": "maggi-star",
+    "image": "assets/images/products/maggi-star-960.webp",
+    "imageSources": "assets/images/products/maggi-star-480.webp 480w, assets/images/products/maggi-star-960.webp 960w, assets/images/products/8k/maggi-star.webp 7680w"
+  },
+  {
+    "name": "Knorr",
+    "category": "seasoning-cubes",
+    "id": "knorr",
+    "description": "Explore Knorr seasoning cubes for soups, stocks and everyday dishes.",
+    "image": "assets/images/products/knorr-960.webp",
+    "imageSources": "assets/images/products/knorr-480.webp 480w, assets/images/products/knorr-960.webp 960w, assets/images/products/8k/knorr.webp 7680w"
+  },
+  {
+    "name": "Sachet Tomato Paste",
+    "category": "tomatoes",
+    "id": "sachet-tomato-paste",
+    "description": "An easy pantry staple for starting a tomato sauce, stew or pot of jollof.",
+    "image": "assets/images/products/sachet-tomato-paste-960.webp",
+    "imageSources": "assets/images/products/sachet-tomato-paste-480.webp 480w, assets/images/products/sachet-tomato-paste-960.webp 960w, assets/images/products/8k/sachet-tomato-paste.webp 7680w"
+  },
+  {
+    "name": "Canned Tomatoes",
+    "category": "tomatoes",
+    "id": "canned-tomatoes",
+    "image": "assets/images/products/canned-tomatoes-960.webp",
+    "imageSources": "assets/images/products/canned-tomatoes-480.webp 480w, assets/images/products/canned-tomatoes-960.webp 960w, assets/images/products/8k/canned-tomatoes.webp 7680w"
+  },
+  {
+    "name": "Spaghetti",
+    "category": "pasta",
+    "id": "spaghetti",
+    "description": "An everyday pasta option for quick dinners and tomato-based sauces.",
+    "image": "assets/images/products/spaghetti-960.webp",
+    "imageSources": "assets/images/products/spaghetti-480.webp 480w, assets/images/products/spaghetti-960.webp 960w, assets/images/products/8k/spaghetti.webp 7680w"
+  },
+  {
+    "id": "suya-seasoning",
+    "name": "Suya Seasoning",
+    "category": "nigerian-spices",
+    "description": "A seasoning option for grilled meat, fish or vegetables.",
+    "availability": "enquiry",
+    "image": "assets/images/products/suya-seasoning-960.webp",
+    "imageSources": "assets/images/products/suya-seasoning-480.webp 480w, assets/images/products/suya-seasoning-960.webp 960w, assets/images/products/8k/suya-seasoning.webp 7680w"
+  },
+  {
+    "id": "pepper-soup-seasoning",
+    "name": "Pepper Soup Seasoning",
+    "category": "nigerian-spices",
+    "description": "Explore a spice blend for Nigerian pepper soup.",
+    "availability": "enquiry",
+    "image": "assets/images/products/pepper-soup-seasoning-960.webp",
+    "imageSources": "assets/images/products/pepper-soup-seasoning-480.webp 296w, assets/images/products/pepper-soup-seasoning-960.webp 592w, assets/images/products/8k/pepper-soup-seasoning.webp 4737w"
+  },
+  {
+    "id": "jollof-seasoning",
+    "name": "Jollof Seasoning",
+    "category": "nigerian-spices",
+    "description": "A seasoning idea for tomato-based rice dishes.",
+    "availability": "enquiry",
+    "image": "assets/images/products/jollof-seasoning-960.webp",
+    "imageSources": "assets/images/products/jollof-seasoning-480.webp 480w, assets/images/products/jollof-seasoning-960.webp 960w, assets/images/products/8k/jollof-seasoning.webp 7680w"
+  },
+  {
+    "id": "palm-oil",
+    "name": "Palm Oil",
+    "category": "oils",
+    "description": "A pantry option for Nigerian soups and stews.",
+    "availability": "enquiry",
+    "image": "assets/images/products/palm-oil-960.webp",
+    "imageSources": "assets/images/products/palm-oil-480.webp 240w, assets/images/products/palm-oil-960.webp 480w, assets/images/products/8k/palm-oil.webp 3840w"
+  },
+  {
+    "id": "vegetable-oil",
+    "name": "Vegetable Oil",
+    "category": "oils",
+    "description": "An everyday cooking oil option.",
+    "availability": "enquiry",
+    "image": "assets/images/products/vegetable-oil-960.webp",
+    "imageSources": "assets/images/products/vegetable-oil-480.webp 480w, assets/images/products/vegetable-oil-960.webp 960w, assets/images/products/8k/vegetable-oil.webp 7680w"
+  },
+  {
+    "id": "ketchup",
+    "name": "Tomato Ketchup",
+    "category": "sauces",
+    "description": "A tomato condiment for dipping, serving and sandwich spreads.",
+    "availability": "enquiry",
+    "image": "assets/images/products/ketchup-960.webp",
+    "imageSources": "assets/images/products/ketchup-480.webp 480w, assets/images/products/ketchup-960.webp 960w, assets/images/products/8k/ketchup.webp 7680w"
+  },
+  {
+    "id": "chilli-garlic-sauce",
+    "name": "Chilli Garlic Sauce",
+    "category": "sauces",
+    "description": "A condiment idea for those who like extra heat.",
+    "availability": "enquiry",
+    "image": "assets/images/products/chilli-garlic-sauce-960.webp",
+    "imageSources": "assets/images/products/chilli-garlic-sauce-480.webp 358w, assets/images/products/chilli-garlic-sauce-960.webp 716w, assets/images/products/8k/chilli-garlic-sauce.webp 5731w"
+  },
+  {
+    "id": "macaroni",
+    "name": "Macaroni",
+    "category": "pasta",
+    "description": "Another pasta shape to explore for quick meals and bakes.",
+    "availability": "enquiry",
+    "image": "assets/images/products/macaroni-960.webp",
+    "imageSources": "assets/images/products/macaroni-480.webp 322w, assets/images/products/macaroni-960.webp 643w, assets/images/products/8k/macaroni.webp 5147w"
+  }
+]

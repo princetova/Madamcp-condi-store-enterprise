@@ -1,0 +1,33 @@
+@import url("variables.css");
+@import url("header.css");
+@import url("home.css");
+@import url("shop.css");
+@import url("footer.css");
+
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--white); color: var(--ink); font: 1rem/1.55 var(--body-font); }
+h1, h2 { font-family: var(--display-font); line-height: 1.05; margin: 0; }
+h1 { font-size: clamp(2.7rem, 7vw, 5.5rem); }
+h2 { font-size: clamp(2rem, 4vw, 3rem); }
+a { color: inherit; text-underline-offset: .22em; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+.container { width: min(72rem, calc(100% - 2.5rem)); margin-inline: auto; }
+.section { padding-block: clamp(2.75rem, 6vw, 5rem); }
+.button {
+  display: inline-block;
+  padding: .72rem 1.1rem;
+  border: 1px solid currentColor;
+  border-radius: .35rem;
+  font: 700 1rem/1.45 var(--body-font);
+  color: inherit;
+  background: transparent;
+  text-decoration: none;
+  cursor: pointer;
+}
+.button-primary { color: #000000; background: var(--yellow); border-color: var(--yellow); }
+.button-primary:hover { background: var(--white); border-color: currentColor; }
+.button-primary:focus-visible { outline-color: var(--yellow); }
+.skip-link { position: absolute; top: 1rem; left: 1rem; padding: .5rem 1rem; background: white; clip-path: inset(50%); }
+.skip-link:focus { clip-path: none; z-index: 1; }

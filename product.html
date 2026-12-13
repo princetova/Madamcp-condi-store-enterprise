@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Product details | Madamcp Condi-Store Enterprise</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/product.css">
+  <link rel="icon" href="assets/images/logo/madamcp-mark.webp" type="image/webp">
+  <script src="assets/js/navigation.js" defer></script>
+  <script src="assets/js/config.js" defer></script>
+  <script src="assets/js/products.js" defer></script>
+  <script src="assets/js/cart.js" defer></script>
+  <script src="assets/js/product-details.js" defer></script>
+</head>
+<body class="product-page">
+
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="top-bar">Packaged seasonings and pantry essentials</div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Madamcp Condi-Store Enterprise home">
+        <img class="brand-mark" src="assets/images/logo/madamcp-mark.webp" width="48" height="48" alt="">
+        <span class="brand-wordmark"><strong>Madamcp</strong><small>Condi-Store Enterprise</small></span>
+      </a>
+      <button type="button" class="menu-toggle button" aria-controls="site-nav" aria-expanded="false" hidden>Menu</button>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop All</a>
+        <a href="index.html#categories">Categories</a>
+        <a class="header-cart" href="cart.html" aria-label="Cart"><svg aria-hidden="true" viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h2l2.5 12h12l2-9H5"/><circle cx="9" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg><span class="cart-badge" aria-hidden="true" hidden></span></a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+
+  <main id="main" class="product-main">
+    <div class="container product-crumb"><a href="shop.html">← Back to shop</a><span aria-hidden="true">/</span><a id="product-category" hidden></a></div>
+    <p id="product-error" class="container" role="status"></p>
+    <noscript><p class="container">Enable JavaScript to view product details.</p></noscript>
+
+    <article id="product-detail" hidden>
+      <section class="container product-lead" aria-labelledby="product-name">
+        <div class="product-stage">
+          <span id="stage-word" aria-hidden="true"></span>
+          <div class="product-stage-image">
+            <img id="product-photo" alt="" fetchpriority="high">
+            <img id="serving-photo" alt="" hidden>
+          </div>
+          <div class="stage-bottom">
+            <span id="stage-caption">Package shown</span>
+            <div class="stage-switch" role="group" aria-label="Product image view" hidden>
+              <button type="button" data-view="product" aria-pressed="true">Pack</button>
+              <button type="button" data-view="serving" aria-pressed="false">Serving idea</button>
+            </div>
+          </div>
+        </div>
+        <div class="product-intro">
+          <p class="product-maker" id="product-maker" hidden></p>
+          <h1 id="product-name"></h1>
+          <p id="product-description"></p>
+          <p id="product-availability" class="availability-note" hidden>Ask the shop about availability.</p>
+          <div class="product-actions">
+            <div class="quantity-picker" role="group" aria-label="Quantity">
+              <button type="button" id="quantity-down" aria-label="Decrease quantity">−</button>
+              <label class="visually-hidden" for="product-quantity">Quantity</label>
+              <input id="product-quantity" type="number" inputmode="numeric" min="1" max="99" value="1">
+              <button type="button" id="quantity-up" aria-label="Increase quantity">+</button>
+            </div>
+            <button class="button button-primary" id="add-product" type="button">Add to cart</button>
+          </div>
+          <p class="product-order-note">The shop confirms prices and pack availability after you submit your request.</p>
+          <div class="product-action-links"><a href="cart.html">View cart ↗︎</a><a href="#product-story">Explore this product ↓</a></div>
+          <p id="product-status" role="status"></p>
+        </div>
+      </section>
+
+      <section id="product-story" class="product-story">
+        <div class="container product-editorial">
+          <div class="story-lead">
+            <h2 id="story-heading">The story behind it</h2>
+            <p id="product-origin"></p>
+            <p id="pack-origin"></p>
+          </div>
+          <div class="story-notes">
+            <section><h3>Nutrition &amp; ingredients</h3><p id="product-nutrition"></p></section>
+            <section><h3>In the kitchen</h3><p id="product-use"></p></section>
+          </div>
+        </div>
+      </section>
+
+      <section class="container product-discovery" aria-labelledby="varieties-heading">
+        <h2 id="varieties-heading">Explore the varieties</h2>
+        <p>Compare familiar styles and see what suits the dish you’re making.</p>
+        <div id="product-styles" class="product-styles"></div>
+        <h3 class="product-related-heading">Related products and photo references</h3>
+        <ul id="product-varieties" class="variety-grid"></ul>
+        <details id="product-sources">
+          <summary>Research sources and image credits</summary>
+          <ul id="product-reference-links"></ul>
+        </details>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="footer-contact">
+        <h2>Let’s connect.</h2>
+        <a class="footer-contact-card" href="https://wa.me/2347039395495">
+          <span class="footer-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.8a8 8 0 0 1-11.8 7L4 20l1.2-4.1A8 8 0 1 1 20 11.8Z"/><path d="M9 8.7c.3-.3.7-.4 1 0l.8 1.5c.1.3-.1.6-.5 1 .5 1 1.4 1.8 2.5 2.4.4-.6.7-.9 1.1-.7l1.4.7c.6.3.4 1.4-.6 1.8-1.2.4-2.8-.3-4.3-1.7C8.9 12.3 8 10.3 9 8.7Z"/></svg></span>
+          <span><small>Customer care</small><strong>Chat on WhatsApp</strong><span>+234 703 939 5495</span></span>
+        </a>
+        <a class="footer-contact-card" href="https://www.google.com/maps/search/?api=1&amp;query=Relief+Market+Owerri+Imo+State+Nigeria">
+          <span class="footer-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 10c0 5-7 10-7 10S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.4"/></svg></span>
+          <span><small>Visit the shop</small><strong>Relief Market, Owerri</strong><span>Imo State, Nigeria</span></span>
+        </a>
+      </div>
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a class="brand brand-footer" href="index.html" aria-label="Madamcp Condi-Store Enterprise home">
+        <img class="brand-mark" src="assets/images/logo/madamcp-mark.webp" width="48" height="48" alt="">
+        <span class="brand-wordmark"><strong>Madamcp</strong><small>Condi-Store Enterprise</small></span>
+      </a>
+          <p>Everyday seasonings, sauces and pantry essentials for Nigerian cooking.</p>
+        </div>
+        <nav class="footer-nav" aria-label="Footer">
+          <h3>Explore</h3>
+          <a href="index.html">Home</a>
+          <a href="shop.html">Shop all</a>
+          <a href="index.html#categories">Categories</a>
+          <a href="index.html#meal-ideas">Meal ideas</a>
+          <a href="cart.html">Cart</a>
+        </nav>
+        <div class="footer-cta">
+          <h3>Let’s stock your kitchen.</h3>
+          <a class="button button-primary" href="https://wa.me/2347039395495">Message the shop <span aria-hidden="true">↗︎</span></a>
+          <address>Relief Market, Owerri<br>Imo State, Nigeria</address>
+          <a class="footer-email" href="mailto:chukasmekus@gmail.com">chukasmekus@gmail.com</a>
+        </div>
+      </div>
+      <p class="footer-bottom">© Madamcp Condi-Store Enterprise</p>
+    </div>
+  </footer>
+  <a class="whatsapp-float" href="https://wa.me/2347039395495" aria-label="Chat with Madamcp on WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.8a8 8 0 0 1-11.8 7L4 20l1.2-4.1A8 8 0 1 1 20 11.8Z"/><path d="M9 8.7c.3-.3.7-.4 1 0l.8 1.5c.1.3-.1.6-.5 1 .5 1 1.4 1.8 2.5 2.4.4-.6.7-.9 1.1-.7l1.4.7c.6.3.4 1.4-.6 1.8-1.2.4-2.8-.3-4.3-1.7C8.9 12.3 8 10.3 9 8.7Z"/></svg><span>Chat on WhatsApp <span aria-hidden="true">↗︎</span></span></a>
+
+</body>
+</html>
