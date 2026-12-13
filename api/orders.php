@@ -26,11 +26,14 @@ try {
     $products = json_decode(file_get_contents(__DIR__ . '/../data/products.json'), true, 512, JSON_THROW_ON_ERROR);
     $order = normaliseOrder($payload, $products);
     $settings = orderSettings();
-    $notifier = termiiNotifier($settings);
     $db = orderDatabase($settings);
     $ipHash = hash_hmac('sha256', $_SERVER['REMOTE_ADDR'] ?? '', $settings['rate_secret']);
-    $reference = saveOrder($db, $order, $ipHash, $notifier);
-    echo json_encode(['reference' => $reference, 'message' => 'Order request received. We’ll get back to you shortly.']);
+    $reference = saveOrder($db, $order, $ipHash);
+    echo json_encode([
+        'reference' => $reference,
+        'message' => 'Order request received. Continue to WhatsApp to send it to the shop.',
+        'whatsappUrl' => orderWhatsappUrl($reference, $order),
+    ]);
 } catch (OrderProblem $problem) {
     http_response_code($problem->status);
     echo json_encode(['error' => $problem->getMessage()]);

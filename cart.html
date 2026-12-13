@@ -41,19 +41,20 @@
     <form id="order-form" class="order-form" hidden>
       <h2>Send your order request</h2>
       <label for="customer-phone">Phone number <span>(required)</span></label>
-      <input id="customer-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="40" placeholder="0800 000 0000" aria-describedby="phone-help" required>
-      <p class="order-help" id="phone-help">We’ll use this number to get back to you about your request.</p>
+      <input id="customer-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="40" placeholder="+234 800 000 0000" aria-describedby="phone-help" required>
+      <p class="order-help" id="phone-help">Enter your number as +234… or 080…; both formats are accepted.</p>
       <label for="special-request">Any special request? <span>(optional)</span></label>
       <textarea id="special-request" name="specialRequest" rows="4" maxlength="500" placeholder="Tell us if you’re looking for something you couldn’t find."></textarea>
       <div class="order-trap" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
-      <button id="request-order" class="button button-primary" type="submit">Submit order</button>
+      <button id="request-order" class="button button-primary" type="submit">Submit order in WhatsApp</button>
       <p class="order-help">The shop will confirm prices, stock and delivery when it contacts you.</p>
       <p id="order-feedback" role="alert"></p>
     </form>
     <div id="order-receipt" class="order-receipt" tabindex="-1" hidden>
       <h2>Order request received</h2>
-      <p>We’ll get back to you shortly.</p>
+      <p>Your request is saved. WhatsApp should open with the order details; press Send there to notify the shop.</p>
       <p>Reference <strong id="order-reference"></strong></p>
+      <p><a id="continue-whatsapp" class="button button-primary" href="https://wa.me/2347039395495">Continue to WhatsApp <span aria-hidden="true">↗︎</span></a></p>
       <a href="shop.html">Continue shopping</a>
     </div>
     <noscript><p>Enable JavaScript to submit your order on the website.</p></noscript>

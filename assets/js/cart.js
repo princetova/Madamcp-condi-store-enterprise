@@ -191,7 +191,10 @@ async function showCart() {
           : "Online orders are temporarily unavailable. Please contact the shop directly.");
       }
       if (!result) throw new OrderSubmissionError("");
-      if (!response.ok || typeof result.reference !== "string" || !/^MC-[A-F0-9]{10}$/.test(result.reference)) {
+      const validWhatsappUrl = typeof result.whatsappUrl === "string"
+        && result.whatsappUrl.startsWith("https://wa.me/2347039395495?text=");
+      if (!response.ok || typeof result.reference !== "string"
+        || !/^MC-[A-F0-9]{10}$/.test(result.reference) || !validWhatsappUrl) {
         if (response.status === 409) attempt = undefined;
         throw new OrderSubmissionError(typeof result.error === "string" ? result.error : "");
       }
@@ -208,8 +211,10 @@ async function showCart() {
       form.reset();
       form.hidden = true;
       document.querySelector("#order-reference").textContent = result.reference;
+      document.querySelector("#continue-whatsapp").href = result.whatsappUrl;
       receipt.hidden = false;
       receipt.focus();
+      window.location.assign(result.whatsappUrl);
     } catch (error) {
       feedback.textContent = error instanceof OrderSubmissionError && error.message
         ? error.message
@@ -217,7 +222,7 @@ async function showCart() {
     } finally {
       submitting = false;
       submit.disabled = false;
-      submit.textContent = "Submit order";
+      submit.textContent = "Submit order in WhatsApp";
       form.removeAttribute("aria-busy");
       phoneInput.readOnly = false;
       commentInput.readOnly = false;

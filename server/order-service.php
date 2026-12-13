@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-const SHOP_SMS_RECIPIENTS = ['2347039395495', '2347085308053'];
+const SHOP_WHATSAPP_NUMBER = '2347039395495';
 
 final class OrderProblem extends RuntimeException
 {
@@ -98,7 +98,7 @@ function existingOrder(PDO $db, string $id, string $fingerprint): ?string
     return $row['reference'];
 }
 
-function saveOrder(PDO $db, array $order, string $ipHash, callable $notify): string
+function saveOrder(PDO $db, array $order, string $ipHash): string
 {
     $itemsJson = json_encode($order['items'], JSON_THROW_ON_ERROR | JSON_UNESCAPED_UNICODE);
     $fingerprint = hash('sha256', json_encode([$order['phone'], $order['note'], $order['items']], JSON_THROW_ON_ERROR));
@@ -122,10 +122,6 @@ function saveOrder(PDO $db, array $order, string $ipHash, callable $notify): str
             (request_id, reference, fingerprint, customer_phone, special_request, items_json, ip_hash, created_at)
             VALUES (?, ?, ?, ?, ?, ?, ?, ?)');
         $insert->execute([$order['id'], $reference, $fingerprint, $order['phone'], $order['note'], $itemsJson, $ipHash, $now]);
-        $alert = $db->prepare('INSERT INTO order_alerts (request_id, recipient, state) VALUES (?, ?, ?)');
-        foreach (SHOP_SMS_RECIPIENTS as $recipient) {
-            $alert->execute([$order['id'], $recipient, 'pending']);
-        }
         $db->commit();
     } catch (Throwable $failure) {
         $db->rollBack();
@@ -135,66 +131,20 @@ function saveOrder(PDO $db, array $order, string $ipHash, callable $notify): str
         throw $failure;
     }
 
-    $update = $db->prepare('UPDATE order_alerts SET state = ?, message_id = ? WHERE request_id = ? AND recipient = ?');
-    foreach (SHOP_SMS_RECIPIENTS as $recipient) {
-        try {
-            [$state, $messageId] = $notify($recipient, orderAlertText($reference, $order));
-            $update->execute([$state, $messageId, $order['id'], $recipient]);
-        } catch (Throwable) {
-            error_log('Madamcp alert state could not be recorded for ' . $reference);
-        }
-    }
     return $reference;
 }
 
-function orderAlertText(string $reference, array $order): string
+function orderWhatsappUrl(string $reference, array $order): string
 {
     $items = array_map(static fn(array $item): string => $item['quantity'] . 'x ' . $item['name'], $order['items']);
-    $body = 'Madamcp ' . $reference . '. Call ' . $order['phone'] . '. '
+    $body = 'Madamcp order ' . $reference . '. Customer phone: ' . $order['phone'] . '. '
         . ($items ? 'Items: ' . implode(', ', $items) . '. ' : 'Special request. ');
     if ($order['note'] !== '') {
         $body .= 'Note: ' . preg_replace('/\s+/u', ' ', $order['note']);
     }
     if (strlen($body) > 270) {
         preg_match('/\A.{0,230}/us', $body, $excerpt);
-        $body = $excerpt[0] . '... Full request in order inbox.';
+        $body = $excerpt[0] . '... Full request is saved in the private order inbox.';
     }
-    return $body;
-}
-
-function termiiNotifier(array $settings): callable
-{
-    $base = rtrim((string) ($settings['termii_base_url'] ?? ''), '/');
-    $host = parse_url($base, PHP_URL_HOST);
-    if (!function_exists('curl_init') || !is_string($host) || !str_starts_with($base, 'https://')
-        || !preg_match('/\A[a-z0-9.-]+\z/i', $host) || $base !== 'https://' . $host
-        || empty($settings['termii_api_key']) || empty($settings['termii_sender'])) {
-        throw new OrderProblem(503, 'Online orders are temporarily unavailable. Please contact the shop directly.');
-    }
-
-    return static function (string $recipient, string $text) use ($settings, $base): array {
-        $curl = curl_init($base . '/api/sms/send');
-        curl_setopt_array($curl, [
-            CURLOPT_POST => true,
-            CURLOPT_POSTFIELDS => json_encode([
-                'to' => $recipient, 'from' => $settings['termii_sender'], 'sms' => $text,
-                'type' => 'plain', 'channel' => 'dnd', 'api_key' => $settings['termii_api_key'],
-            ], JSON_THROW_ON_ERROR),
-            CURLOPT_HTTPHEADER => ['Content-Type: application/json', 'Accept: application/json'],
-            CURLOPT_RETURNTRANSFER => true,
-            CURLOPT_CONNECTTIMEOUT => 2,
-            CURLOPT_TIMEOUT => 4,
-        ]);
-        $response = curl_exec($curl);
-        $status = (int) curl_getinfo($curl, CURLINFO_HTTP_CODE);
-        if ($response === false || $status >= 500) {
-            return ['unknown', null];
-        }
-        $data = json_decode($response, true);
-        if ($status >= 200 && $status < 300 && ($data['code'] ?? '') === 'ok') {
-            $id = (string) ($data['message_id_str'] ?? $data['message_id'] ?? '');
-            return ['accepted', $id === '' ? null : substr($id, 0, 128)];
-        }
-        return ['rejected', null];
-    };
+    return 'https://wa.me/' . SHOP_WHATSAPP_NUMBER . '?text=' . rawurlencode(trim($body));
 }

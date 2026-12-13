@@ -56,7 +56,6 @@ try {
             FROM orders ORDER BY created_at DESC, request_id DESC LIMIT 31 OFFSET $offset")->fetchAll();
         $hasNext = count($orders) > 30;
         $orders = array_slice($orders, 0, 30);
-        $alerts = $db->prepare('SELECT recipient, state FROM order_alerts WHERE request_id = ? ORDER BY recipient');
     }
 } catch (Throwable) {
     http_response_code(503);
@@ -88,7 +87,7 @@ try {
       <input type="hidden" name="csrf" value="<?= escape($_SESSION['csrf']) ?>">
       <button class="button" type="submit" name="logout">Sign out</button>
     </form>
-    <p>Accepted means the SMS provider accepted the alert for sending. Check the provider dashboard for handset delivery.</p>
+    <p>Orders are saved here before the customer continues to WhatsApp. Confirm delivery in the shop’s WhatsApp chat.</p>
     <?php if (!$orders): ?><p>No orders on this page.</p><?php endif; ?>
     <?php foreach ($orders as $order): ?>
       <article class="inbox-order">
@@ -101,10 +100,6 @@ try {
         <?php if ($order['special_request'] !== ''): ?>
           <h3>Special request</h3><p class="inbox-request"><?= escape($order['special_request']) ?></p>
         <?php endif; ?>
-        <h3>SMS alerts</h3>
-        <ul><?php $alerts->execute([$order['request_id']]); foreach ($alerts->fetchAll() as $alert): ?>
-          <li>+<?= escape($alert['recipient']) ?> · <?= escape($alert['state']) ?></li>
-        <?php endforeach; ?></ul>
       </article>
     <?php endforeach; ?>
     <p><?php if ($page > 1): ?><a href="?page=<?= $page - 1 ?>">← Newer orders</a> · <?php endif; ?>
